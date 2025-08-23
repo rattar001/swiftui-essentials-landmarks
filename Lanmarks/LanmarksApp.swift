@@ -1,0 +1,17 @@
+//
+//  LanmarksApp.swift
+//  Lanmarks
+//
+//  Created by Wongsathorn Phorit on 23/8/2568 BE.
+//
+
+import SwiftUI
+
+@main
+struct LanmarksApp: App {
+    var body: some Scene {
+        WindowGroup {
+            ContentView()
+        }
+    }
+}
